@@ -13,11 +13,21 @@ section.paths .path-card h3{box-sizing:border-box;width:100%;background:#041F54;
 section.paths .path-card p{margin:20px var(--inset) 22px}
 section.paths .path-card span{padding:0 var(--inset)}
 .path-card b{display:inline-block;transition:transform .2s;margin-left:5px}
-.path-card:is(:hover,:focus-visible){transform:translateY(-5px);box-shadow:0 13px 24px #041F541c}
-.path-card:is(:hover,:focus-visible) b{transform:translateX(5px)}
+a.path-card:is(:hover,:focus-visible){transform:translateY(-5px);box-shadow:0 13px 24px #041F541c}
+a.path-card:is(:hover,:focus-visible) b{transform:translateX(5px)}
 .detail{max-width:740px;margin:auto;background:#fff;border-radius:18px;padding:clamp(24px,4vw,50px)}
 .detail h2{text-align:left;font-size:27px;margin:30px 0 12px}
 .backlink{display:block;text-align:center;margin:32px auto 0}
 @media(max-width:720px){.path-grid{grid-template-columns:1fr}.path-card{padding:24px}.path-card h3{font-size:27px}}
 @media(prefers-reduced-motion:no-preference){@keyframes enter-card{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}.path-card{animation:enter-card .45s ease-out backwards}.path-card:nth-child(even){animation-delay:.09s}}
 @media(prefers-reduced-motion:reduce){.path-card,.path-card b{transition:none!important;transform:none!important}}
+
+#explore{padding:32px 5% 36px}
+#explore h2{font-size:clamp(27px,2.8vw,36px);margin-bottom:20px}
+#explore .path-grid{max-width:960px;gap:16px}
+#explore .path-card{--inset:20px;padding-bottom:14px;border-radius:12px}
+#explore h3{font-size:23px;padding:11px var(--inset)}
+#explore p{font-size:16px;line-height:1.42;margin:12px var(--inset)}
+#explore span{font-size:15px}
+.upcoming p{color:#045d60;font-weight:600}
+@media(max-width:720px){#explore{padding-block:24px}#explore .path-grid{gap:12px}#explore h3{font-size:21px}}

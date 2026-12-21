@@ -25,7 +25,16 @@
 .roster small{font:500 clamp(13px,1.12vw,16px)/1.2 "Playfair Display",Georgia,serif;color:#deeaff}
 .roster dd{margin:0;font-weight:bold;font-size:clamp(16px,1.35vw,21px)}
 .roster article dt+dd{margin-top:12px}
-.roster .dept{grid-row:5;grid-column:var(--j)/span 10}
+.roster .dept{grid-row:5;grid-column:var(--j)/span 8}
+.roster .dept[style="--j:41"],.roster .dept[style="--j:51"]{grid-column-end:span 10}
+.roster .sponsor{align-self:start}
+@media(min-width:1100px){
+.roster{grid-template-columns:repeat(60,minmax(0,1fr))}
+.roster .dept{margin:0 5px}
+.roster .dept dt{font-size:clamp(15px,1.27vw,20px);padding-inline:3px;min-height:96px}
+.roster .dept dl:first-child{min-height:164px;justify-content:flex-start}
+.roster .notes p{text-align:center}
+}
 .roster .dept dt{background:#376697;font-size:clamp(16px,1.37vw,21px);min-height:88px}
 .roster .dept dd{font-size:clamp(15px,1.25vw,20px);padding:0 4px}
 .roster .unlisted{font-weight:400;color:#45597a}

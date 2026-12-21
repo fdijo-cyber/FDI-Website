@@ -1,0 +1,39 @@
+
+.bfa{padding:clamp(36px,5vw,72px) 6%;background:white;color:#041F54;font-family:"Playfair Display",Georgia,serif}
+.bfa-wrap{max-width:1144px;margin:auto}
+.bfa-kicker{color:#0D3C92;letter-spacing:.13em;font-size:15px;font-weight:700}
+.bfa-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.bfa h2,.bfa h1{font:700 clamp(32px,4vw,48px)/1.18 "Playfair Display",Georgia,serif;margin:10px 0 14px}
+.bfa p{font-size:clamp(17px,1.6vw,20px);line-height:1.55;margin:0 0 26px;color:#30486B;max-width:840px}
+.bfa a,.bfa a:visited{font-weight:700;color:#0D3C92;font-size:18px}
+.bfa a:hover{text-decoration:underline}
+.bfa-pics{display:grid;grid-template-columns:2fr 1fr;gap:14px;grid-template-rows:repeat(2,1fr)}
+.bfa-pics button{display:block;position:relative;padding:0;border:0;background:#DAE3F7;overflow:hidden;border-radius:15px;cursor:zoom-in;min-width:0;aspect-ratio:1.5}
+.bfa-pics button:first-child{grid-row:span 2;aspect-ratio:auto}
+.bfa-pics img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform .32s}
+.bfa-pics button:hover img{transform:scale(1.035)}
+.bfa-pics.full{grid-template-columns:repeat(3,1fr)}
+.bfa-pics.full button:first-child{grid-row:auto;aspect-ratio:1.5}
+.bfa-foot{margin-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.bfa dialog{padding:12px;border:none;max-width:min(880px,92vw);color:#041F54;border-radius:16px}
+.bfa dialog::backdrop{background:#031738de}
+.bfa dialog img{display:block;max-height:62vh;max-width:100%;margin:auto;border-radius:8px}
+.bfa dialog p{margin:12px auto;text-align:center;font-size:16px}
+.bfa dialog form{display:flex;justify-content:space-between;gap:8px}
+.bfa dialog button{background:#041F54;color:white;border:none;border-radius:8px;font:700 16px Georgia;padding:10px 15px;cursor:pointer}
+@media(max-width:680px){.bfa-pics,.bfa-pics.full{grid-template-columns:1fr 1fr;gap:8px}.bfa-pics:not(.full) button:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:1.5}.bfa-kicker{font-size:12px}.bfa-top{gap:5px;margin-bottom:14px}}
+@media(prefers-reduced-motion:reduce){.bfa-pics img{transition:none}}
+/* Boxed recap */
+.bfa.workshop-section{background:#EEF0FE;padding-block:42px}
+.workshop-section .bfa-top h2{font-size:40px;margin:0}
+.workshop-section .bfa-top{margin-bottom:24px}
+.bfa-columns{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.bfa-columns .workshop-explanation-card-1{gap:12px}
+.bfa-columns .card-1-heading{padding:0;margin:0;font-size:28px}
+.bfa-columns p{margin:0;color:#222225;font-size:18px;line-height:1.55}
+.bfa-columns p:first-of-type{margin-bottom:8px}
+.bfa-columns .bfa-pics{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:12px}
+.bfa-columns .bfa-pics button:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:1.8}
+.bfa-columns .bfa-pics button{border-radius:12px;aspect-ratio:1.7}
+.workshop-section .bfa-foot{justify-content:flex-end}
+@media(max-width:900px){.bfa-columns{grid-template-columns:1fr;gap:22px}.bfa-columns p{padding:20px;font-size:17px}.workshop-section .bfa-top h2{font-size:32px}.workshop-section .bfa-top a{font-size:16px}}

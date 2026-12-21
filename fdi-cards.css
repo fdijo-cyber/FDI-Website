@@ -1,0 +1,23 @@
+
+.paths{background:#DAE3F7;padding:clamp(36px,5vw,72px) 6%;color:#041F54}
+.paths h2,.paths h1{margin:0 0 34px;text-align:center;font:bold clamp(30px,4vw,48px)/1.2 "Playfair Display",Georgia,serif;color:#041F54}
+.path-grid{max-width:1144px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:auto;gap:24px}
+.path-card,.path-card:visited{background:white;color:#041F54;border-radius:18px;display:flex;flex-direction:column;align-items:start;padding:30px 34px;box-shadow:0 5px 12px #041F5409;border-top:6px solid #041F54;transition:transform .24s,box-shadow .24s}
+.path-card:nth-child(2n){border-top-color:#023e48}
+.path-card h3{margin:0;font:700 32px/1.2 "Playfair Display",Georgia,serif}
+.path-card p,.detail p{font:400 18px/1.55 "Playfair Display",Georgia,serif;color:#30486b;margin:16px 0 24px}
+.path-card span,.detail a,.backlink{font:600 17px/1.4 "Playfair Display",Georgia,serif;color:#0D3C92;margin-top:auto}
+.path-card:nth-child(even) span{color:#045d60}
+section.paths .path-card{border:0;background:white;overflow:hidden;padding:0 0 26px;--inset:clamp(22px,3vw,34px)}
+section.paths .path-card h3{box-sizing:border-box;width:100%;background:#041F54;color:white;padding:17px var(--inset)}
+section.paths .path-card p{margin:20px var(--inset) 22px}
+section.paths .path-card span{padding:0 var(--inset)}
+.path-card b{display:inline-block;transition:transform .2s;margin-left:5px}
+.path-card:is(:hover,:focus-visible){transform:translateY(-5px);box-shadow:0 13px 24px #041F541c}
+.path-card:is(:hover,:focus-visible) b{transform:translateX(5px)}
+.detail{max-width:740px;margin:auto;background:#fff;border-radius:18px;padding:clamp(24px,4vw,50px)}
+.detail h2{text-align:left;font-size:27px;margin:30px 0 12px}
+.backlink{display:block;text-align:center;margin:32px auto 0}
+@media(max-width:720px){.path-grid{grid-template-columns:1fr}.path-card{padding:24px}.path-card h3{font-size:27px}}
+@media(prefers-reduced-motion:no-preference){@keyframes enter-card{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}.path-card{animation:enter-card .45s ease-out backwards}.path-card:nth-child(even){animation-delay:.09s}}
+@media(prefers-reduced-motion:reduce){.path-card,.path-card b{transition:none!important;transform:none!important}}

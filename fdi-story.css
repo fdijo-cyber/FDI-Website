@@ -1,0 +1,23 @@
+
+#story{color:#041F54;background:#DAE3F7;font-family:"Playfair Display",Georgia,serif}
+#story p{font-size:clamp(18px,1.6vw,22px);line-height:1.55;margin:0;color:#182E4C}
+#story .intro,#story .goals{display:grid;grid-template-columns:1fr 1.08fr;gap:5vw;align-items:center;max-width:1480px;margin:auto;padding:clamp(42px,5vw,78px) 6%}
+#story h1{margin:0 0 20px;font-size:clamp(46px,5vw,72px);line-height:1.12}
+#story a{font-weight:700;color:#0D3C92}
+#story .storylinks{display:flex;gap:12px;margin-top:30px}
+#story .storylinks a{border:1.5px solid #0D3C92;border-radius:8px;padding:13px 22px;text-align:center}
+#story .storylinks a:first-child,#story .storylinks a:hover{background:#0D3C92;color:white}
+#story .storylinks a:first-child:hover{background:#041F54}
+#story figure{margin:0}
+#story figure img{display:block;width:100%;border-radius:16px}
+#story figcaption{margin-top:10px;font-size:14px;color:#30486b}
+#story .origin{background:white;padding:48px 6%;text-align:center}
+#story h2{font-size:clamp(29px,3vw,42px);margin:0 0 20px}
+#story .origin p{max-width:840px;margin:0 auto 18px;font-size:19px}
+#story .origin a{font-size:18px}
+#story .goals{grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+#story article{background:white;border-radius:18px;overflow:hidden}
+#story article h2{font-size:30px;background:#041F54;color:white;padding:16px 28px;margin:0}
+#story article p{padding:24px 28px;font-size:18px}
+@media(max-width:720px){.mast nav a:not(.apply){margin-right:3vw}}
+@media(max-width:760px){#story .intro,#story .goals{grid-template-columns:1fr;gap:28px}#story .storylinks a{padding:12px 8px;flex:1;font-size:15px}#story .origin{text-align:left}#story .origin p{font-size:18px}}
